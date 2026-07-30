@@ -719,6 +719,9 @@ Fragment(AP4_File&                input_file,
                 }
             } else {
                 all_samples_are_sync = false;
+                if (sample_count == 0) {
+                    only_first_sample_is_sync = false;
+                }
             }
             
             // next sample
